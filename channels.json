@@ -1,0 +1,20 @@
+{
+  "simply-explained": {
+    "name": "Simply Explained", "youtube_id": "", "secret": "SIMPLY", "voice": "bf_emma", "speed": 1.0,
+    "category": "27", "min_sources": 2, "seconds": [20, 60], "publish": "private",
+    "brief": "One everyday why or how question, answered by showing it work. The drawing must explain it with the sound off.",
+    "never": ["health advice", "money advice", "law", "politics", "breaking news"]
+  },
+  "viral-lab": {
+    "name": "Viral Lab", "youtube_id": "", "secret": "VIRAL", "voice": "bm_george", "speed": 1.0,
+    "category": "24", "min_sources": 0, "needs_trick": true, "seconds": [15, 60], "publish": "private",
+    "brief": "Take the trick behind a viral video (reveal, reversal, question, pace) and put it on a completely new story starring our own character.",
+    "never": ["footage, audio, scripts, titles or characters from anyone else", "tragedy", "politics", "health", "children", "real people"]
+  },
+  "seasoncurve": {
+    "name": "SeasonCurve Sport", "youtube_id": "UCgBnvteHFMwxEy9fwfjuLxQ", "secret": "SEASONCURVE", "voice": "bm_lewis", "speed": 1.0,
+    "category": "17", "min_sources": 2, "seconds": [20, 60], "publish": "private",
+    "brief": "Something coaches say or do, why it fails, what to do instead, with the study on screen.",
+    "never": ["injury diagnosis", "named children", "players' faces", "universal training loads"]
+  }
+}

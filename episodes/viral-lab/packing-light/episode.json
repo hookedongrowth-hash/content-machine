@@ -1,0 +1,22 @@
+{
+ "channel": "viral-lab",
+ "title": "He packed for everything. Almost.",
+ "description": "Three days away. One small bag. How hard can it be?",
+ "angle": "The bag grows with every sensible decision, and the one thing left behind was next to the small bag all along.",
+ "trick": "Expectation vs reality: promise something modest, escalate three times, then the missing thing was in the first shot.",
+ "inspired_by": {"format": "Expectation vs reality skits as a family, no single video", "idea": "Suitcase and passport premise from ChatGPT's strategy, 24 December 2026"},
+ "tags": ["packing", "travel", "expectation vs reality", "animation", "relatable"],
+ "sources": [],
+ "gaps": [0.35, 0.25, 0.3, 0.45, 0.3, 0.4, 0.75, 0.3],
+ "tail": 1.5,
+ "lines": [
+  "Three days away. He's taking one small bag.",
+  "And an umbrella, in case it rains.",
+  "A torch. And a second torch, so the first one isn't lonely.",
+  "Snow boots. For Portugal.",
+  "Three chargers, for two devices.",
+  "By now, the bag weighs more than he does.",
+  "Passport, please.",
+  "It's at home. On the kitchen table. Next to the small bag."
+ ]
+}

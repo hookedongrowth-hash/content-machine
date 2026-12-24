@@ -1,0 +1,19 @@
+{
+ "channel": "simply-explained",
+ "title": "Your fridge doesn't make cold",
+ "description": "A fridge is a heat mover. It pulls warmth out of your food and drops it in your kitchen.",
+ "angle": "Follow one bit of heat from the milk to the kitchen.",
+ "tags": ["how does a fridge work", "refrigerator", "everyday science", "simply explained", "physics"],
+ "sources": [
+  {"url": "https://www.danfoss.com/en-gb/about-danfoss/our-businesses/cooling/the-fridge-how-it-works", "supports": "Heat moves from inside to outside; liquid evaporates inside; compressor raises temperature; the back feels warm"},
+  {"url": "https://www.ifixit.com/Wiki/How_a_Refrigerator_Works", "supports": "Four parts of the cycle; condenser at the back or underneath; evaporator absorbs heat from the air inside"}
+ ],
+ "lines": [
+  "Your fridge doesn't make cold. It steals heat.",
+  "Most people picture it blowing cold air in. Really, it's pulling warmth out.",
+  "Thin pipes inside carry a liquid that boils while it's still freezing cold. And boiling soaks up heat from your food.",
+  "Then a pump squeezes that gas until it's hotter than your kitchen.",
+  "Now the heat can escape, through pipes on the outside. The gas turns back into liquid, and goes round again.",
+  "So put your hand behind the fridge. That warmth used to be in your milk."
+ ]
+}

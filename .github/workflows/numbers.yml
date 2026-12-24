@@ -1,0 +1,21 @@
+name: Weekly numbers
+on:
+  schedule: [{cron: "10 15 * * 0"}]
+  workflow_dispatch:
+concurrency: {group: machine, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_SEASONCURVE: ${{ secrets.YT_REFRESH_SEASONCURVE }}
+      YT_REFRESH_SIMPLY: ${{ secrets.YT_REFRESH_SIMPLY }}
+      YT_REFRESH_VIRAL: ${{ secrets.YT_REFRESH_VIRAL }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m engine.numbers
+      - run: |
+          git config user.name content-machine && git config user.email actions@users.noreply.github.com
+          git add stats && (git diff --cached --quiet || (git commit -qm "Weekly numbers" && git pull -q --rebase && git push -q))
